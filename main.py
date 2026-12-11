@@ -13,6 +13,8 @@ Method choice per maze, from a cheap 18-row sample:
   to a flat-array deque BFS when the frontier stays corridor-thin.
 
 Reads the single file in /input, writes answers to /output/<id>.out.
+Every method is exact: the answer is the true fewest-step distance,
+or -1 when the exit is unreachable.
 """
 
 import os
